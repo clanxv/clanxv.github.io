@@ -17,7 +17,7 @@ footer{margin-top:32px;gap:16px;flex-wrap:wrap}footer span:first-child{font-weig
 @keyframes float{50%{transform:translateY(5px)}}@keyframes shine{to{opacity:.36}}
 @media(max-width:760px){main{padding:24px 0}.row{margin:26px 0 20px}article{display:block;border-radius:23px}.art,.info{width:100%}.art{aspect-ratio:1.5}.info{padding:24px 24px 30px}h2{margin:10px 0}p{font-size:16px;margin-bottom:20px}a{width:100%;justify-content:center}header{padding-bottom:18px}.logo{font-size:21px}.logo svg{width:37px}header span,footer,.row span{font-size:12px}footer{margin-top:22px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
+footer a,footer a:hover{display:inline;background:none;color:#ffda87;border-radius:0;padding:6px 0;box-shadow:none;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;transform:none}</style>
 <main><header><div class="logo"><svg viewBox="0 0 54 38" aria-hidden="true"><path fill="#ffcf69" d="M13 3Q27 6 41 3Q49 2 53 28Q53 42 39 30L35 26H19L15 30Q1 42 1 28Q4 3 13 3"/><path stroke="#262740" stroke-width="4" stroke-linecap="round" d="M11 15h11m-5.5-5.5v11"/><g fill="#262740"><circle cx="35" cy="18" r="3"/><circle cx="42" cy="12" r="3"/></g></svg><div><b>XV</b> CLAN</div></div><span>CLANXV.GITHUB.IO</span></header>
 <div class="row"><h1>Thư viện game</h1><span>1 game</span></div>
 <section aria-label="Danh sách game"><article><div class="art"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-label="Gấu trúc đỏ chèo thuyền câu cá dưới trăng" role="img">
@@ -61,6 +61,6 @@ footer{margin-top:32px;gap:16px;flex-wrap:wrap}footer span:first-child{font-weig
 <ellipse cx="800" cy="546" rx="34" ry="6" stroke="#ffe2ab" stroke-width="2" fill="none"/><circle cx="800" cy="536" r="10" fill="#fff7d6"/><path d="M790 536a10 10 0 0 1 20 0" fill="#f15647"/>
 </svg></div>
 <div class="info"><small>Thư giãn · Chơi cùng bạn</small><h2>Ao Mochi</h2><p>Câu cá bên hồ, chăm vườn và nấu ăn cùng các thành viên XV Clan.</p><a href="https://clan.taildb895d.ts.net/" target="_blank" rel="noopener noreferrer">Vào chơi <span aria-hidden="true">↗</span></a></div></article></section>
-<footer><span>XV Clan</span><span>Game mới sẽ xuất hiện tại đây.</span></footer></main><script>let s=42;function rand(){s=s*16807%2147483647;return s/2147483647}
+<footer><span>XV Clan</span><a href="./privacy.html">Chính sách quyền riêng tư</a></footer></main><script>let s=42;function rand(){s=s*16807%2147483647;return s/2147483647}
 document.querySelector('#stars').innerHTML=Array.from({length:95},(_,i)=>{const x=rand()*1600-200,y=rand()*322-48;if(y>200&&(x<150||x>1050))return "";if(x>320&&x<860&&y<220&&innerWidth>innerHeight*.8)return '';return '<use class="glow" href="#star" transform="translate('+x+' '+y+') scale('+(rand()*.82+.15)+')"/>'}).join('')</script></html>
 
